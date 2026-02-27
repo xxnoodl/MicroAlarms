@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Micro Alarms Prototype</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Micro Alarms</h1>
+      <p class="muted">Non-destructive prototype (local-only, reversible actions)</p>
+    </header>
+
+    <section class="card">
+      <h2>Template</h2>
+      <ul id="template-list"></ul>
+      <button id="start-run">Start morning run</button>
+    </section>
+
+    <section class="card" id="run-card">
+      <div class="row">
+        <h2>Active Run</h2>
+        <span id="run-status" class="badge">IDLE</span>
+      </div>
+      <p id="checkpoint" class="muted">No active checkpoint.</p>
+      <ul id="run-steps"></ul>
+      <div class="row">
+        <button id="abort-run" class="danger" disabled>Abort run</button>
+        <button id="undo-action" disabled>Undo last action</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Immutable Action Log</h2>
+      <ul id="event-log"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
